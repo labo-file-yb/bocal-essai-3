@@ -1,5 +1,5 @@
-def remise(prix):
-    return round(prix * 0.9, 2)
+def remise(prix, taux):
+    return round(prix * (1 - taux), 2)
 
 
 def total(prix_unitaire, quantite):
