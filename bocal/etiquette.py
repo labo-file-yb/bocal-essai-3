@@ -1,2 +1,2 @@
 def titre(nom):
-    return nom.strip().capitalize()
+    return nom.strip().strip().capitalize()
